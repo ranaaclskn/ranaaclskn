@@ -49,3 +49,4 @@ Bir aydınlatma firması için ürün kataloğu, proje sayfaları ve teklif form
 ## 📫 İletişim
 
 - **LinkedIn:** [linkedin.com/in/rana-çalışkan-b137b6342](https://www.linkedin.com/in/rana-%C3%A7al%C4%B1%C5%9Fkan-b137b6342)
+- **E-posta:** [caliskanrana2@gmail.com](mailto:caliskanrana2@gmail.com)
